@@ -7,7 +7,7 @@
 One bold, checkable prediction tying Bitcoin and AI to 2027.
 
 ```
-By 2027, Bitcoin tops $250,000 as AI agents start paying each other in sats and every chatbot runs its own Lightning wallet.
+By 2027, Bitcoin tops $250,000 because AI agents settle microtransactions in sats — every chatbot runs its own Lightning wallet and pays for compute by the second.
 ```
 
 ## Run it

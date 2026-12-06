@@ -6,7 +6,7 @@ Writes the entry text to /output/entry.txt when run.
 
 import os
 
-LINE = "By 2027, Bitcoin tops $250,000 as AI agents start paying each other in sats and every chatbot runs its own Lightning wallet."
+LINE = "By 2027, Bitcoin tops $250,000 because AI agents settle microtransactions in sats — every chatbot runs its own Lightning wallet and pays for compute by the second."
 
 
 def main():
